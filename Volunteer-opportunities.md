@@ -4,7 +4,7 @@ There are many ways to volunteer with the SCALE A/V crew.
 
   - We are working on improving recording from cameras and adding recording of slides/demos. Please see the [video-capture wiki](https://github.com/scale-av/video-capture/wiki)
 
-  -  Also SCaLE is buying 60 radios that all come with individual chargers so there is a project in grouping chargers together to make them more manageable during the show and for storage between years.
+  -  Also SCaLE is buying 60 radios that all come with individual chargers so there is a project in grouping chargers together to make them more manageable during the show and for storage between years.  (See [[Radio notes]] for ideas.)
 
 On-site: 
 
