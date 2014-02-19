@@ -1,10 +1,13 @@
+## A/V Room
+The A/V Team will be based out of Catalina B.  The room will be locked and you will usually have to knock to be let in.  There is usually someone in the A/V room during volunteer hours.  A couple of people will have keycards for the room.
+
 ## Communications
-Please note that cell reception can be pretty bad inside the hotel.  Don't rely on being able to call people in the hotel.  Depending on the state of the wifi, e-mail may be better.  
+Please note that cell reception can be pretty bad inside the hotel.  Don't rely on being able to call people who are at the hotel.  Depending on the state of the wifi, e-mail may be better for communications.  
 
 At the conference, we will be using two-way radios to communicate when we're outside the A/V room. There will usually be someone in the A/V room at all times, and we'll have a whiteboard to leave messages.
 
 ## Registration
-Registration for volunteers is handled by the team lead, and those of you who signed up early should be registered.  You should just go through the normal check-in in the registration area to receive your badge. If the computer asks for an e-mail address, it would be the one you used to sign up on the volunteer form. 
+Registration for volunteers is handled by the team lead.  You should just go through the normal check-in in the registration area to receive your badge. If the computer asks for an e-mail address, it would be the one you used to sign up on the volunteer form. 
 
 If you encounter problems, you should ask for Lan at the A/V operations center.  Please come by the A/V room at your earliest convenience so we can meet and you can see what we're about.  Ask at the registration desk for directions.
 
