@@ -24,5 +24,7 @@ According to the SCALE schedule, talks begin at 10am and end around 7pm.  Some o
 
 You are expected to be available during the time periods you agreed to work.  You may be needed to troubleshoot rooms or relieve someone to go off to lunch or take a break.  Unless you are operating cameras, monitoring rooms, or manning Radio Central, you have some leeway to go off for a bit and come back.  There will be a mechanism for you to leave messages so we know when you will be back.
 
+If you fill out [this form](http://bit.ly/1jGEMms) with your time constraints and the talks you want to see, Lan will have a better idea of how to schedule you.
+
 ## Training
 Tom will be doing training sessions on Thursday evening and Friday evening, time TBD.  We'll be training each other, for the most part.  We'll all be busy, so please ask if you have questions, but don't be offended if we can't answer right away.  Just be patient and find someone to shadow.
