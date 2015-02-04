@@ -1,20 +1,28 @@
-There are many ways to volunteer with the SCALE A/V crew.
-
-Notes from @mproctor13
+There are many ways to volunteer with the SCALE A/V crew.   This list has only been lightly edited for SCALE 13x.
 
 ## Before SCaLE: 
 
-  - We are working on improving recording from cameras and adding recording of slides/demos. Please see the [video-capture wiki](https://github.com/scale-av/video-capture/wiki)
+  - We are working on improving recording from cameras and adding recording of slides/demos. Please see the [video-capture wiki](https://github.com/scale-av/video-capture/wiki), but note that the wiki may be out of date.
 
-  -  Also SCaLE is buying 60 radios that all come with individual chargers so there is a project in grouping chargers together to make them more manageable during the show and for storage between years.  (See [[Radio notes]] for ideas.)
+  -  Also SCaLE has 60 two-way radios that the staff uses to communicate.  We had problems last year with the signal, so this year, we are looking into getting repeaters and reprogramming the radios.  We will also need to check on the batteries, since they have been in storage for a year. 
+
+  - Planning: documentation on the hardware/software.  Write up a basic troubleshooting procedure.  Create setup diagrams for the room, including wiring diagrams for the equipment.  Make signs and checklists. 
 
 ## On-site: 
+ - Setup on Wednesday
+ 
+ - Teardown on Sunday
 
- - Depending on where we get with the above. Things could change but Ilan is pushing to one person for each camera. So of the people on the list how many of you are ready to take responsibility for a camera? 
-It looks like there are about 8 rooms schedule concurrently we have a max of 10 cameras. So we would need at least that many people plus extra for breaks. People could trade off so that you get to monitor/record/switch the talks you want to see? Do you guys have friends that would like to do this. 
+ - Monitor video streams and control cameras.  This is done from a computer in the A/V control room.
 
- - Also depending on where the record system gets to there will be the job of cutting videos up for upload to youtube.
+ - Monitor audio
 
- - It would be nice for someone to take charge of the radios, i.e.,  give out the radios, put in place a checkout system, make sure radios all get back and plugged in every day. 
+ - Troubleshoot issues: resolve problems in rooms, resolve hardware or software issues
 
- - Tom King has returned and taken charge of getting our rental equipment, and I don't want to step on his toes but I am guessing there will be the opportunity to live mix audio in La Jolla and to be part of in-room A/V reaction force. 
+ - Take charge of the radios, i.e.,  give out the radios, put in place a checkout system, make sure radios all get back and plugged in every day. 
+
+ - Manage video display adapters.  This year, we will have a stash of adapters for people looking to connect displayport, DVI, or HDMI to our projectors (VGA).
+
+ - Edit video for upload at the end of day.
+
+ - Soundboard mixing for some events
