@@ -12,6 +12,8 @@ Registration for volunteers is handled by the team lead.  You should just go thr
 If you encounter problems, you should ask for Lan at the A/V operations center.  Please come by the A/V room at your earliest convenience so we can meet and you can see what we're about.  Ask at the registration desk for directions.
 
 ## Check-in for rooms
+SCALE provides a small set of hotel rooms for volunteers who work most of the conference.  This is a privilege offered to volunteers who have done good work for us before.
+
 If you are staying at the Hilton, you can check-in at the front desk. You should've received room confirmation details with the dates of your stay.  They will require a credit card on file to cover any extra charges.  If you have a room at the Hilton, parking should be covered through the room.  Be sure to let them know if you need a parking pass.  You should also ask about whether the room includes free Internet access, and if so, what the code is.
 
 ## Parking
@@ -24,17 +26,17 @@ There are parking pay stations in the hotel near the parking elevators.  You sho
 If you are staying at the Hilton, parking is covered by the room, and you can use the parking pass they give you to leave the hotel parking.  
 
 ## Meals
-Your meals are covered for the shift you work.  Meal vouchers will be handled by Lan.  Meal vouchers cover Friday through Sunday.  Dinner will be provided on Thursday. 
+Your meals are covered for the shift you work.  Meal vouchers will be handled by Lan.  Meal vouchers cover Friday (?) through Sunday.  Dinner will be provided on Thursday(?).  (This might have changed since we changed from a 3-day to a 4-day conference. 
 
 ## Shifts
-According to the SCALE schedule, talks begin at 10am and end around 7pm.  Some of us come in a little earlier to check over all the rooms at the beginning of the day. 
+According to the SCALE schedule, talks begin at 10am and end around 7pm.  We try to meet up around 9am to go over some training and check over all the rooms.
 
 You are expected to be available during the time periods you agreed to work.  You may be needed to troubleshoot rooms or relieve someone to go off to lunch or take a break.  Unless you are operating cameras, monitoring rooms, or manning Radio Central, you have some leeway to go off for a bit and come back.  There will be a mechanism for you to leave messages so we know when you will be back.
 
-If you fill out [this form](http://bit.ly/1jGEMms) with your time constraints and the talks you want to see, Lan will have a better idea of how to schedule you.
+If you fill out [this form](http://goo.gl/forms/m344aoqEIt) with your time constraints and the talks you want to see, Lan will have a better idea of how to schedule you.
 
 ## Training
-Tom will be doing training sessions on Thursday evening and Friday evening, time TBD.  This will include how to handle the microphones and radios.  We'll be training each other, for the most part.  We'll all be busy, so please ask if you have questions, but don't be offended if we can't answer right away.  Just be patient and find someone to shadow.
+TBD.  Tom will handle the audio training. This will include how to handle the microphones and radios.  We'll be training each other, for the most part.  We'll all be busy, so please ask if you have questions, but don't be offended if we can't answer right away.  Just be patient and find someone to shadow.
 
 ## Questions, concerns, complaints
 You can aim most questions, concerns, complaints at Lan before, during, and after SCALE. 
