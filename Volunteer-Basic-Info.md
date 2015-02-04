@@ -9,7 +9,7 @@ At the conference, we will be using two-way radios to communicate when we're out
 ## Registration
 Registration for volunteers is handled by the team lead.  You should just go through the normal check-in in the registration area to receive your badge. If the computer asks for an e-mail address, it would be the one you used to sign up on the volunteer form. 
 
-If you encounter problems, you should ask for Lan at the A/V operations center.  Please come by the A/V room at your earliest convenience so we can meet and you can see what we're about.  Ask at the registration desk for directions.
+If you encounter problems, you should ask for Lan at the A/V operations center.  Please come by the A/V room at your earliest convenience so we can meet and you can see what we're about.  We'll also hand out a SCALE A/V t-shirt, depending on whether you had already signed up for one or if we have extras.  Ask at the registration desk for directions.
 
 ## Check-in for rooms
 SCALE provides a small set of hotel rooms for volunteers who work most of the conference.  This is a privilege offered to volunteers who have done good work for us before.
