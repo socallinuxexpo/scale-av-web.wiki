@@ -21,14 +21,29 @@
 
 </h3>Troubleshooting</h3>
 
-<h2>Camera Control</h2>
+<h2>The camera control web page</h2>
 * Connect to the <a href="http://centuryab.scaleav.us/html-frontend/operate.html">camera control page</a>
-* Choose a room from the yellow bar at the top of the screen
-* The slides display in the center section of the screen
-** If the center section of the slider disappears refresh the page
-* The KVM
-** Side A of the KVM displays the show banner stream
-** Side B of the KVM is for the presenter's slides
-* The Scan Converter
-** Scan affects the slided
-** Pan, Tilt, Zoom and Step affect the camera
+* Choose a room from the yellow menu bar at the top of the screen
+* The slides display in the lower right, the video stream in the upper left of the screen
+<h3>Controls</h3>
+<ul>
+<li><b>Camera controls</b>
+  <ul>
+  <li>Pan moves the camera left and right</li>
+  <li>Tilt moves the camera up and down.  Zero is looking straight out.</li>
+  <li>Zoom controls are not currently stable.  After making a change either numerically or by using the handles you need to click on another control to execute the change.</li>
+  <li>Step affects the amount the handles (up and down arrows) change the value for the other three controls</li>
+  </ul></li>
+<li><b>Signs</b> allows the conference slide show to be rebooted</li>
+<li><b>Overflow Streaming</b> allows splitting the stream to a second room</li>
+<li><b>Recording</b> allows control of the recorded stream
+  <ul>
+  <li>If the center section of the slider disappears refresh the page</li>
+  </ul></li>
+<li><b>KVM</b>
+  <ul>
+  <li>Side A of the KVM displays the show banner stream</li>
+  <li>Side B of the KVM is for the presenter's slides</li>
+  </ul></li>
+<li>The <b>Scan</b> Converter controls affect the slides</li>
+</ul>
