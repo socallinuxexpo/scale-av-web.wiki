@@ -20,3 +20,15 @@
 </table>
 
 </h3>Troubleshooting</h3>
+
+<h2>Camera Control</h2>
+* Connect to the <a href="http://centuryab.scaleav.us/html-frontend/operate.html">camera control page</a>
+* Choose a room from the yellow bar at the top of the screen
+* The slides display in the center section of the screen
+** If the center section of the slider disappears refresh the page
+* The KVM
+** Side A of the KVM displays the show banner stream
+** Side B of the KVM is for the presenter's slides
+* The Scan Converter
+** Scan affects the slided
+** Pan, Tilt, Zoom and Step affect the camera
