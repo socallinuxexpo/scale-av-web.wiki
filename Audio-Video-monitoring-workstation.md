@@ -1,14 +1,25 @@
-<h2>Workstation installation</h2>
+<h2>A/V Monitoring Workstation installation</h2>
+<ul>
+<li>OS version</li>
+<li>Video driver</li>
+<li>VLC settings</li>
+</ul>
 
-<h2>Starting the workstation, services and applications</h2>
-* Turn on the workstation
-* Log in as user 'monitor'
-* Make sure you have networking
-* Start Jackd
+<h2>Starting the AV monitoring workstation, services and applications</h2>
+<ul>
+<li>Turn on the workstation</li>
+<li>Log in as user 'monitor'</li>
+<li>Make sure you have networking</li>
+<li>Start Jackd
+<pre>
   /home/all/jackd &
-* Start the monitoring suite of VLC instances
+</pre></li>
+<li>Start the monitoring suite of VLC instances
+<pre>
   /home/all/monitor_all
-* We are using the i3 desktop.  Some useful keyboard shortcuts are:
+</pre></li>
+<li>We are using the i3 desktop.  Some useful keyboard shortcuts are:</li>
+
 <table><tr><th>Key</th><th>Function</th></tr>
 <tr><td>Windows-Arrow</td><td>Switch focus to next window</td></tr>
 <tr><td>Windows-Shift-Arrow</td><td>Move the currently focused window</td></tr>
@@ -18,8 +29,15 @@
 <tr><td>Windows-V</td><td>Tile the currently focused window vertically</td></tr>
 <tr><td>Alt Enter</td><td>Open a shell</td></tr>
 </table>
+</ul>
 
-</h3>Troubleshooting</h3>
+</h3>Troubleshooting the AV monitoring workstation</h3>
+<ul>
+<li>If a VLC instance hangs
+<pre>
+pkill -f <room_name>
+</pre></li>
+</ul>
 
 <h2>The camera control web page</h2>
 * Connect to the <a href="http://centuryab.scaleav.us/html-frontend/operate.html">camera control page</a>
