@@ -1,3 +1,5 @@
+*Some of this info is out of date due to new venue*
+
 ## A/V Room
 The A/V Team will be based out of Catalina B.  The room will be locked and you will usually have to knock to be let in.  There is usually someone in the A/V room during volunteer hours.  A couple of people will have keycards for the room.
 
