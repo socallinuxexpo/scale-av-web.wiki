@@ -65,9 +65,7 @@ You may also consider carpooling, public transportation, or the use of Lyft or U
 
 ## Meals
 
-Boxed lunches will be provided for on-site volunteers; I assume they will be delivered to the staff break room.   I don't believe there are any provisions for breakfast.  Dinner is still TBD.
-
-Some snacks will be provided, but you should be discreet or we might get in trouble with the venue.
+Boxed lunches will be provided for on-site volunteers in the staff break room, which is Room 208.   I don't believe there are any provisions for breakfast.  Dinner is still TBD. Outside food  and beverage are not permitted in the venue.
 
 There are many restaurants and shops around the venue, so there should be more options and less crowding, if you want to find your own food.
 
