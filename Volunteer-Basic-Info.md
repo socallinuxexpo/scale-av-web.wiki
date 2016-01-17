@@ -25,14 +25,14 @@ Tom has requested that folks with soundboard experience meet with him on Wednesd
 Here is an overview of what to expect:
  * TUESDAY NIGHT, time TBD - Start setting up the A/V NOC.
 
- * WEDNESDAY, 8am until we are done - A/V will start setting up audio equipment around 8am; mostly handled by the company PSAV and not us volunteers.  By noon or 1pm, things will be setup enough that we can install the cameras and video streaming computers.  
+ * WEDNESDAY, 8am until we are done - A/V will start setting up audio equipment around 8am; mostly handled by the company PSAV and not us volunteers.  By 1pm, things will be setup enough that we can install the cameras and video streaming computers.  
 
  * THURSDAY - SUNDAY (8am to 6pm*) - We are proposing 5-hour morning and afternoon shifts. Morning shifts will start around 8am, and primarily involve making sure all the rooms are ready for sessions.  Afternoon shifts will start at noon, and things can get busy if we need to reset some of the rooms for evening events.    *We need one volunteer with soundboard experience to support evening events.  
 
  * SUNDAY EVENING - We start tearing down as soon as rooms empty.  When there are many hands, the teardown happens very quickly, and we'll be done.
 
 ## Communications
-At the conference, the SCALE team are using rented two-way radios that can be picked up from Mike Bass from the Tech NOC (?).  We are also encouraged to use [Slack] (https://slack.com/) to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan for an invitation, so you can access our team channels.
+At the conference, the SCALE team are using rented two-way radios that can be picked up from Mike Bass from the Tech NOC (?).  We are also encouraged to use [Slack] (https://scale-conf.slack.com) to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan or Bala for an invitation, so you can access our team channels.
 
 Additionally, there will usually be someone in the A/V NOC between 8am and 6pm.
 
