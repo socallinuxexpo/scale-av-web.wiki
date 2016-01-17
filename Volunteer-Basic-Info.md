@@ -1,44 +1,53 @@
-*Most of this info is out of date due to new venue*
+This is a new venue, so please bear with us as we work through new processes.
 
-## A/V Room
-The A/V Team will be based out of Catalina B.  The room will be locked and you will usually have to knock to be let in.  There is usually someone in the A/V room during volunteer hours.  A couple of people will have keycards for the room.
+## A/V NOC
+The A/V team will be based out of room 205.  It is a small room, so there will not be a lot of room to "hang out".  
+
 
 ## Communications
-Please note that cell reception can be pretty bad inside the hotel.  Don't rely on being able to call people who are at the hotel.  Depending on the state of the wifi, e-mail may be better for communications.  
+At the conference, the SCALE team are using rented two-way radios that can be picked up from Mike Bass in Tech (room 2??).  We are also encouraged to use Slack to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan for an invitation, so you can access our private channels.
 
-At the conference, we will be using two-way radios to communicate when we're outside the A/V room. There will usually be someone in the A/V room at all times, and we'll have a whiteboard to leave messages.
+Additionally, there will usually be someone in the A/V NOC during the normal hours, and we will have a way to leave messages.
 
 ## Registration
-Registration for volunteers is handled by the team lead.  You should just go through the normal check-in in the registration area to receive your badge. If the computer asks for an e-mail address, it would be the one you used to sign up on the volunteer form. 
+Registration for volunteers is handled by the team lead.  We have already submitted a list of names to Registration.  You should all have received an email around January 9th, confirming your registration for SCALE.  If you don't have this email, you should contact Lan.
 
-If you encounter problems, you should ask for Lan at the A/V operations center.  Please come by the A/V room at your earliest convenience so we can meet and you can see what we're about.  We'll also hand out a SCALE A/V t-shirt, depending on whether you had already signed up for one or if we have extras.  Ask at the registration desk for directions.
+You will not get your badge until the Registration area has been set up.  We go through the same process as everyone to pick up our badge.  There will be a bank of self-serve kiosks where you can check in.  Your name will be called and you will get your badge and the conference swag.  Please go straight to the A/V NOC to check in with Lan.  We also have t-shirts for the A/V team; please wear them when you're working, so people can identify you. 
 
 ## Check-in for rooms
 SCALE provides a small set of hotel rooms for volunteers who work most of the conference.  This is a privilege offered to volunteers who have done good work for us before.
 
-If you are staying at the Hilton, you can check-in at the front desk. You should've received room confirmation details with the dates of your stay.  They will require a credit card on file to cover any extra charges.  If you have a room at the Hilton, parking should be covered through the room.  Be sure to let them know if you need a parking pass.  You should also ask about whether the room includes free Internet access, and if so, what the code is.
+You should have already received a confirmation email directly form the hotel, as well as an email from Ilan telling you to please contact him and not the hotel if you want to change anything about your reservation.
+
+SCALE will only cover the room and the parking.  The hotel will require a credit card on file to cover any extra charges.  Be sure to let them know if you need a parking pass.  You should also ask about whether the room includes free Internet access, and if so, what the code is.
 
 ## Parking
-You should park at the Hilton.  Don't necessarily believe the "lot full" sign; go through the parking structure anyway.    
+SCALE will reimburse parking or transportation costs after the conference, within reason.  SCALE will only pay for parking once per day.  Please be frugal as SCALE had a lot of new expenses with the new venue.  
 
-The parking rate through SCALE is $10/day for attendees.  I don't remember how that is handled.  If you are a volunteer, you should get your ticket validated by Bala at the registration desk.
+If you have a room at the Westin, please park there and take the free shuttle or walk to the convention center.
 
-There are parking pay stations in the hotel near the parking elevators.  You should take care of your ticket there before you return to the car. If I recall correctly, you insert your parking ticket with the validation ticket and you receive another ticket in return that will allow you to exit the parking garage.
+The parking rate at the convention center is $9/day, or $16/day for in-and-out privileges.  There are other parking options here:
 
-If you are staying at the Hilton, parking is covered by the room, and you can use the parking pass they give you to leave the hotel parking.  
+You may also consider carpooling, public transportation, or the use of Lyft or Uber.  Many of the volunteers are local to the Pasadena area, so getting around should be cheaper.
 
 ## Meals
-Your meals are covered for the shift you work.  Meal vouchers will be handled by Lan.  Meal vouchers cover Friday (?) through Sunday.  Dinner will be provided on Thursday(?).  (This might have changed since we changed from a 3-day to a 4-day conference. 
+
+Boxed lunches will be provided for on-site volunteers; I assume they will be delivered to the staff lounge (room ???).  I don't believe there are any provisions for breakfast.  Dinner is still TBD.
+
+Some snacks will be provided, but you should be discreet or we might get in trouble with the venue.
+
+There are many restaurants and shops around the venue, so there should be more options and less crowding, if you want to find your own food.
 
 ## Shifts
-According to the SCALE schedule, talks begin at 10am and end around 7pm.  We try to meet up around 9am to go over some training and check over all the rooms.
+The bulk of volunteers are needed from 8am to 6pm.  We are aiming for 5-hour shifts in the morning and afternoon, which overlap around noon.  This should enable you to enjoy the conference or having too long of a day.  
 
-You are expected to be available during the time periods you agreed to work.  You may be needed to troubleshoot rooms or relieve someone to go off to lunch or take a break.  Unless you are operating cameras, monitoring rooms, or manning Radio Central, you have some leeway to go off for a bit and come back.  There will be a mechanism for you to leave messages so we know when you will be back.
+We will need at least one volunteer with soundboard experience to support the evening events. Hopefully, this duty will rotate to a different volunteer each night.
 
-If you fill out [this form](http://goo.gl/forms/m344aoqEIt) with your time constraints and the talks you want to see, Lan will have a better idea of how to schedule you.
+Please fill out the Doodle Poll to list your availability.  It is extremely easy to update your availability should things change. Scheduling will be handled on a day-by-day basis.
+http://doodle.com/poll/qpabdit4ugq555f5#table
 
 ## Training
-TBD.  Tom will handle the audio training. This will include how to handle the microphones and radios.  We'll be training each other, for the most part.  We'll all be busy, so please ask if you have questions, but don't be offended if we can't answer right away.  Just be patient and find someone to shadow.
+TBD.
 
 ## Questions, concerns, complaints
 You can aim most questions, concerns, complaints at Lan before, during, and after SCALE. 
