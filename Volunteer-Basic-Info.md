@@ -1,5 +1,14 @@
 In 2016, the Southern California Linux Expo moved to a new venue.  Please bear with us as this leads to some major changes in our processes compared to previous years.
 
+Table of Contents
+* [When] (#when)
+* [Where] (#where)
+* [Communications] (#communications)
+* [Hotel Rooms] (#hotel_rooms)
+* [Parking] (#parking)
+* [Meals] (#meals)
+* [Shifts] (#shifts)
+* [Training] (#training)
 
 ## When
 The Southern California Linux Expo is on January 21-24, 2016, Thursday through Sunday.  However, the volunteer staff is needed as early as Tuesday night to start setup.
