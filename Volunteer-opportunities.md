@@ -1,4 +1,4 @@
-There are many ways to volunteer with the SCALE A/V crew.   This list has only been lightly edited for SCALE 14x.
+There are many ways to volunteer with the SCALE A/V crew.   This list has only been lightly edited for SCALE 14x.  (Some editing needed to update some of the roles.]
 
 ## Before SCaLE: 
 
