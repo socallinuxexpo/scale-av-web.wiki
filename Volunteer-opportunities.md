@@ -2,7 +2,7 @@ There are many ways to volunteer with the SCALE A/V crew.   This list has only b
 
 ## Before SCaLE: 
 
-  - We are working on improving recording from cameras and adding recording of slides/demos. Please see the [video-capture wiki](https://github.com/scale-av/video-capture/wiki), but note that the wiki may be out of date.
+  - Working on software relating to camera control, recording.
 
   - Planning: documentation on the hardware/software.  Write up a basic troubleshooting procedure.  Create setup diagrams for the room, including wiring diagrams for the equipment.  Make signs and checklists. 
 
@@ -21,6 +21,6 @@ There are many ways to volunteer with the SCALE A/V crew.   This list has only b
 
  - Manage video display adapters.  This year, we will have a stash of adapters for people looking to connect displayport, DVI, or HDMI to our projectors (VGA).
 
- - Edit video for upload at the end of day.
+ - Post-video workflow to segment stream into individual sessions
 
  - Soundboard mixing for some events
