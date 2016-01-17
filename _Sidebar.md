@@ -1,4 +1,4 @@
-Table of Contents
+Volunteer info
 * [When] (#when)
 * [Where] (#where)
 * [Communications] (#communications)
