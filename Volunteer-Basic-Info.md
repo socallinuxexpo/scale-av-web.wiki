@@ -80,7 +80,9 @@ Please fill out the Doodle Poll to list your availability.  It is extremely easy
 http://doodle.com/poll/qpabdit4ugq555f5#table
 
 ## Training
-TBD.
+Training will be provided onsite.
+There are many veteran volunteers who can answer basic questions.
+The [AV Decision Tree] may be a useful starting point for troubleshooting.
 
 ## Questions, concerns, complaints
-You can aim most questions, concerns, complaints at Lan before, during, and after SCALE. 
+Lan Dang is the volunteer wrangler for the SCALE A/V Team.  Her goal is to make sure SCALE A/V is well-supported, you all have a good experience and want to come back to help out again next year.  Address all questions, concerns, and complaints to her.
