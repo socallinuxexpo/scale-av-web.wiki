@@ -55,12 +55,12 @@ SCALE provides a small set of hotel rooms for volunteers who work most of the co
 
 You should have already received a confirmation email directly form the hotel, as well as an email from Ilan telling you to please contact him and not the hotel if you want to change anything about your reservation.
 
-SCALE will only cover the room and the parking.  The hotel will require a credit card on file to cover any extra charges.  Be sure to let them know if you need a parking pass.  If you don't need a car, you should consider taking Lyft/Uber to the hotel; that may be reimbursable.  You should also ask about whether the room includes free Internet access, and if so, what the code is.
+SCALE will only cover the room and the parking.  The hotel will require a credit card on file to cover any extra charges.  Be sure to let them know if you need a parking pass.  If you don't need a car, you should consider taking Lyft/Uber/Uber Pool to the hotel if it is under $25/each way; that may be reimbursable.  You should also ask about whether the room includes free Internet access, and if so, what the code is.
 
 ## Parking
 Here is the general information regarding [parking] (http://www.socallinuxexpo.org/scale/14x/parking) at the venue or around Pasadena.  You may also consider carpooling or other modes of [transportation] (http://www.socallinuxexpo.org/scale/14x/transportation). 
 
-SCALE will handle parking reimbursement after the conference, within reason.  If you have a hotel room, they will not want to reimburse parking at the convention center.  If you can get a Lyft/Uber/Uber Pool to the hotel (under $25/round trip), that would be even better.  Please be frugal as SCALE had a lot of new expenses with the new venue. 
+SCALE will handle parking reimbursement after the conference, within reason.  Please be frugal as SCALE had a lot of new expenses with the new venue.   If you have a hotel room, they will not want to reimburse parking at the convention center.  If you are staying at the hotel and can get a Lyft/Uber/Uber Pool to the hotel (under $25/each way), that would be even better.  
 
 The Westin hotel is a 10-minute walk from the venue; there is a free shuttle should run regularly on Thursday-Sunday.  You can request adhoc shuttle service to places within 2-mile radius of the hotel, but you may have to wait around on the shuttle's availability.
 
