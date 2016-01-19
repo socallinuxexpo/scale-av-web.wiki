@@ -36,8 +36,8 @@ There are many ways to volunteer with the SCALE A/V crew.
      - Help other teams disassemble and stage their equipment.
 
  ## Volunteer positions within A/V NOC
-  - stream monitoring (2 people) - one hour on, one hour off
   - reception/triage (1 person) - greet people coming to NOC, answer basic questions, direct them to appropriate person, take messages, keep track of issues, manage video adapters.  (We will have a stash of adapters for people looking to connect displayport, DVI, or HDMI to our projectors, which take VGA input.)
+  - stream monitoring (2 people) - one hour on, one hour off
   - stream troubleshooting monitoring (1 person)
   - technical lead (1 person) - directs repairs
   - field techs troubleshooting room audio issues (2 people)
