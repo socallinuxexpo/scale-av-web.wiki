@@ -39,7 +39,7 @@ Our operations and registration will primarily be on the 2nd floor of the Confer
 * Slack - We are also encouraged to use [Slack] (https://scale-conf.slack.com) to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan (@socallinuxexpo.org) or Bala  (@socallinuxexpo.org) for an invitation, so you can access our team channels.
 * Messages - There should be someone in the A/V NOC between 8am and 6pm.  Leave a message at the desk.
 
-## Registration/ Check-in
+## Registration
 Registration for volunteers was handled by the team lead.  We have already submitted a list of names to Registration.  You should all have received an email around January 9th, confirming your registration for SCALE.  If you don't have this email, you should contact Lan.
 
 You will not be able to get your badge until the Registration area has been set up, late Wednesday night or early Thursday.  The registration area is near the entrance to the Expo Hall, on the convention center side.
