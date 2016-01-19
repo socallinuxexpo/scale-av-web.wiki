@@ -36,16 +36,29 @@ There are many ways to volunteer with the SCALE A/V crew.
      - Help other teams disassemble and stage their equipment.
 
  ## Volunteer positions within A/V NOC
-  - reception/triage (1 person) - greet people coming to NOC, answer basic questions, direct them to appropriate person, take messages, keep track of issues, manage video adapters.  (We will have a stash of adapters for people looking to connect displayport, DVI, or HDMI to our projectors, which take VGA input.)
-  - stream monitoring (2 people) - one hour on, one hour off
+** NOTE ** During the mornings, there is a checkout process to ensure the rooms are ready for the day.  Afternoons can be busy because some rooms may need to be reconfigured.  Additionally, some evening events require A/V preparation and support.
+
+  - reception/triage (1 person) 
+    * greet people coming to NOC
+    * answer basic questions or direct them to appropriate person
+    * take messages
+    * keep track of issues
+    * manage video adapters.  (We will have a stash of adapters for people looking to connect displayport, DVI, or HDMI to our projectors, which take VGA input.)
+  - stream monitoring (2 people) - scheduled to work one hour, be off one hour, train other monitors
+    * center cameras on speaker
+    * adjust scan converter settings to center and maximize slides
   - stream troubleshooting monitoring (1 person)
-  - technical lead (1 person) - directs repairs
+    * check for room issues
+  - technical lead (1 person)
+    * directs field techs, hardware/software hackers to resolve issues 
   - field techs troubleshooting room audio issues (2 people)
     - replace batteries in microphones
     - mics not working (check receiver)
     - projector issues
     - room speakers not loud enough, feedback, bad cabling
     - streaming computer issues
-  - soundboard operators (usually evening events)  - managed by Tom King.  most of the time, this is just turning on certain mic channels during a talk or adjusting volume for a panel speaker
-  - hardware/software hackers (as-needed) - deal with issues relating to video streaming computers
+  - soundboard operators (usually evening events)  - managed by Tom King
+    - most of the time, this is just turning on certain mic channels during a talk or adjusting volume for a panel speaker
+  - hardware/software hackers (as-needed) 
+    - deal with issues relating to video streaming computers
 
