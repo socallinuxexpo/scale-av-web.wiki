@@ -16,7 +16,7 @@ Here is an overview of what to expect:
  * SUNDAY EVENING - We start tearing down as soon as rooms empty.  When there are many hands, the teardown happens very quickly, and we should be mostly done by 7 or 8pm.
 
 ## Where
-SCALE will be at the Pasadena Convention Center, which is in downtown Pasadena within walking distance of many shops and restaurants and even movie theaters.  Directions available [here] (http://www.socallinuxexpo.org/scale/14x/venue). Map available [here] (http://i.imgur.com/1eUACEN.jpg)
+SCALE will be at the Pasadena Convention Center, which is in downtown Pasadena within walking distance of many shops and restaurants and even movie theaters.  Directions available [here] (http://www.socallinuxexpo.org/scale/14x/venue). General map of the Pasadena area [here] (http://i.imgur.com/1eUACEN.jpg).
 
 Here is an [overview of the Pasadena Convention Center Facility] (http://pasadenacenter.visitpasadena.com/facility/).
 
