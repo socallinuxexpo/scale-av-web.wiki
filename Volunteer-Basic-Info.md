@@ -40,13 +40,13 @@ Our operations and registration will primarily be on the 2nd floor of the Confer
 * Messages - There should be someone in the A/V NOC between 8am and 6pm.  Leave a message at the desk.
 
 ## Registration
-Registration for volunteers was handled by the team lead.  We have already submitted a list of names to Registration.  You should all have received an email around January 9th, confirming your registration for SCALE.  If you don't have this email, you should contact Lan.
+SCALE Registration for volunteers was handled by the team lead.  We have already submitted a list of names to Registration.  You should all have received an email around January 9th, confirming your registration for SCALE.  If you don't have this email, you should contact Lan.
 
-You will not be able to get your badge until the Registration area has been set up, late Wednesday night or early Thursday.  The registration area is near the entrance to the Expo Hall, on the convention center side.
+You will not be able to pick up your badge until the Registration area has been set up, late Wednesday night or early Thursday.  The registration area is near the entrance to the Expo Hall, on the convention center side.
 
-It is the same process for staff or attendee to pick up a badge.  You go to Registration, check-in via the bank of self-serve kiosks.  (The email gave you an express check-in code.  Otherwise, they will ask for your first, last name and email address.)    Your name will be called and you will get your badge and the conference swag.  
+It is the same process for staff or attendee to pick up a badge.  You go to Registration, check-in via the bank of self-serve kiosks.  If you received an email from registration, there is a express check-in code.  If you didn't get the email or misplaced it, just enter your first and last name and the email address you used to sign up as a volunteer.  Your name will be called and you will get your badge and the conference swag.  If there is a problem, go find Lan, and we will resolve it.
 
-Please go to the A/V NOC (room 205) to check in with Lan.  We also have t-shirts for the A/V team; please wear them when you're working, so people can identify you. 
+After you've picked up your badge, you can check in with Lan at the A/V NOC (room 205).  We'll get you oriented.  We also have t-shirts for the A/V team; please wear them when you're working.  Depending on availability, we will hand out multiple shirts, so you can wear them multiple days.
 
 ## Hotel rooms
 SCALE attendees are primarily staying at the Westin Pasadena, a few blocks away from the venue.  When that sold out, there was overflow to the Sheraton Pasadena, which is right next to the Convention Center; this is more expensive hotel.  
