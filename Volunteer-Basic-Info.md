@@ -9,7 +9,7 @@ Tom has requested that folks with soundboard experience meet with him on Wednesd
 Here is an overview of what to expect:
  * TUESDAY NIGHT, from 8pm to 10pm -- Unload and start setting up the A/V NOC.
 
- * WEDNESDAY, 10am until we are done -  A/V hopes to start setting up audio equipment around 8am, but it is dependent on the company PSAV, who will be installing our rented equipment.  They will probably be done by 1pm, which is when we will be able to install the cameras and video streaming computers.
+ * WEDNESDAY, 10am until we are done.  (The latest we can stay is 10pm.) -  We need to complete setting up the NOC.  We are renting our equipment for PSAV, who will be handling the installation of the audio equipment.  Once they are done, which should be around 1pm, we will be installing and testing the cameras and video streaming computers.
 
  * THURSDAY - SUNDAY (8am to 6pm*) - We are proposing 5-hour morning and afternoon shifts. Morning shifts will start around 8am, and primarily involve making sure all the rooms are ready for sessions.  Afternoon shifts will start at noon, and things can get busy if we need to reset some of the rooms for evening events.    *We need one volunteer with soundboard experience to support evening events.  
 
