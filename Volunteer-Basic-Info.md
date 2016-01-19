@@ -85,5 +85,5 @@ There are many veteran volunteers who can answer basic questions.
 The [AV Decision Tree] (AV Decision Tree) may be a useful starting point for troubleshooting.
 If you are on monitoring duty, the [Audio Video monitoring workstation notes] (Audio Video monitoring workstation) will be quite useful.
 
-## Questions, concerns, complaints
+## Questions
 Lan Dang is the volunteer wrangler for the SCALE A/V Team.  Her goal is to make sure SCALE A/V is well-supported, you all have a good experience and want to come back to help out again next year.  Address all questions, concerns, and complaints to her.
