@@ -7,13 +7,13 @@ The Southern California Linux Expo is on January 21-24, 2016, Thursday through S
 Tom has requested that folks with soundboard experience meet with him on Wednesday night so he can go over what is needed for some of the events.  
 
 Here is an overview of what to expect:
- * TUESDAY NIGHT, time TBD - Start setting up the A/V NOC.
+ * TUESDAY NIGHT, from 8pm to 10pm -- Unload and start setting up the A/V NOC.
 
- * WEDNESDAY, TBD until we are done -  A/V hopes to start setting up audio equipment around 8am, but it is dependent on the company PSAV, who will be installing our rented equipment.  Only when they are done will we be able to install the cameras and video streaming computers.
+ * WEDNESDAY, 10am until we are done -  A/V hopes to start setting up audio equipment around 8am, but it is dependent on the company PSAV, who will be installing our rented equipment.  They will probably be done by 1pm, which is when we will be able to install the cameras and video streaming computers.
 
  * THURSDAY - SUNDAY (8am to 6pm*) - We are proposing 5-hour morning and afternoon shifts. Morning shifts will start around 8am, and primarily involve making sure all the rooms are ready for sessions.  Afternoon shifts will start at noon, and things can get busy if we need to reset some of the rooms for evening events.    *We need one volunteer with soundboard experience to support evening events.  
 
- * SUNDAY EVENING - We start tearing down as soon as rooms empty.  When there are many hands, the teardown happens very quickly, and we'll be done.
+ * SUNDAY EVENING - We start tearing down as soon as rooms empty.  When there are many hands, the teardown happens very quickly, and we should be mostly done by 7 or 8pm.
 
 ## Where
 SCALE will be at the Pasadena Convention Center, which is in downtown Pasadena within walking distance of many shops and restaurants and even movie theaters.  Directions available [here] (http://www.socallinuxexpo.org/scale/14x/venue).
@@ -28,24 +28,25 @@ Registration is in the Convention Center near the entrance to the Expo floor, wh
 
 Our operations and registration will primarily be on the 2nd floor of the Conference Center.
 * A/V NOC (Room 205) - Our command center.  We handle audio issues and video streaming.  We also provide the video adapters for our presenters.
-* Tech NOC (room 219) - We pick up radios here.  Tech team is responsible for networking and infrastructure support.
+* Tech NOC (room 215) - We pick up radios here.  Tech team is responsible for networking and infrastructure support.
 * Speaker lounge/Press (room 207) - This is where the speakers hang out and practice their talks.  There will be a workstation/printer there.
-* Break room (room 209) - This is where the staff hangs out and probably where lunch will be.
+* Break room (room 208) - This is where the staff hangs out and probably where lunch will be.
 
 
 ## Communications
-At the conference, the SCALE team are using rented two-way radios that can be picked up from Mike Bass from the Tech NOC.  We are also encouraged to use [Slack] (https://scale-conf.slack.com) to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan or Bala for an invitation, so you can access our team channels.
-
-Additionally, there will usually be someone in the A/V NOC between 8am and 6pm.
+* Email - announcements and discussions usually occur on the [scale-av mailing list] (https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-av).  Please sign up early, as it requires approval to add your subscription.  
+* Radio - We use two-way radios to communicate at the venue.  If you need a radio, please check it out from the Tech NOC; there will be a sign-out sheet.  Check it in at the end of the day so they can charge it. You are responsible for the radio and will be charged if you don't return it.  The radios have two channels, one for A/V and one for general/Tech.  Please ensure your radio stays on your team's channel.  If you have any comments on how well the radios work, there will be a comment box on the sign-out sheet. 
+* Slack - We are also encouraged to use [Slack] (https://scale-conf.slack.com) to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan (@socallinuxexpo.org) or Bala  (@socallinuxexpo.org) for an invitation, so you can access our team channels.
+* Messages - There should be someone in the A/V NOC between 8am and 6pm.  Leave a message at the desk.
 
 ## Registration/ Check-in
-Registration for volunteers is handled by the team lead.  We have already submitted a list of names to Registration.  You should all have received an email around January 9th, confirming your registration for SCALE.  If you don't have this email, you should contact Lan.
+Registration for volunteers was handled by the team lead.  We have already submitted a list of names to Registration.  You should all have received an email around January 9th, confirming your registration for SCALE.  If you don't have this email, you should contact Lan.
 
-You will not be able to get your badge until the Registration area has been set up, late Wednesday night or early Thursday.  
+You will not be able to get your badge until the Registration area has been set up, late Wednesday night or early Thursday.  The registration area is near the entrance to the Expo Hall, on the convention center side.
 
 It is the same process for staff or attendee to pick up a badge.  You go to Registration, check-in via the bank of self-serve kiosks.  (The email gave you an express check-in code.  Otherwise, they will ask for your first, last name and email address.)    Your name will be called and you will get your badge and the conference swag.  
 
-Please go straight to the A/V NOC to check in with Lan.  We also have t-shirts for the A/V team; please wear them when you're working, so people can identify you. 
+Please go to the A/V NOC (room 205) to check in with Lan.  We also have t-shirts for the A/V team; please wear them when you're working, so people can identify you. 
 
 ## Hotel rooms
 SCALE attendees are primarily staying at the Westin Pasadena, a few blocks away from the venue.  When that sold out, there was overflow to the Sheraton Pasadena, which is right next to the Convention Center; this is more expensive hotel.  
@@ -66,7 +67,7 @@ The Westin hotel is a 10-minute walk from the venue; there is a free shuttle sho
 
 ## Meals
 
-Boxed lunches will be provided for on-site volunteers in the staff break room, which is Room 208.   I don't believe there are any provisions for breakfast.  Dinner is still TBD. Outside food  and beverage are not permitted in the venue.
+Boxed lunches will be provided for on-site volunteers in the staff break room, which is Room 208.   I don't believe there are any provisions for breakfast.  Dinner is still TBD.  Outside food and beverage are not permitted in the venue.
 
 There are many restaurants and shops around the venue, so there should be more options and less crowding, if you want to find your own food.
 
@@ -75,7 +76,7 @@ The bulk of volunteers are needed from 8am to 6pm.  We are aiming for 5-hour shi
 
 We will need at least one volunteer with soundboard experience to support the evening events. Hopefully, this duty will rotate to a different volunteer each night.
 
-Please fill out the Doodle Poll to list your availability.  It is extremely easy to update your availability should things change. Scheduling will be handled on a day-by-day basis.
+Please fill out the Doodle Poll to list your availability.  It is extremely easy to update your availability should things change.  (Click on your name to edit your doodle poll entry.)  Scheduling will be handled on a day-by-day basis.
 http://doodle.com/poll/qpabdit4ugq555f5#table
 
 ## Training
