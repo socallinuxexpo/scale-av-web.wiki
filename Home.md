@@ -10,5 +10,6 @@ This contains information that would be useful to a volunteer on the SCALE A/V t
 * [How do we communicate?] (Volunteer Basic Info#communications)
 * [What was that about a hotel room?] (Volunteer Basic Info#hotel rooms)
 * [What is the parking situation?] (Volunteer Basic Info#parking)
+* [How do I check in?] (Volunteer Basic Info#registration)
 * [What are we doing for meals?] (Volunteer Basic Info#meals)
 * [What about ???] (Volunteer Basic Info#questions)
