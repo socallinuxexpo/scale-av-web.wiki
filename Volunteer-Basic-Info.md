@@ -7,9 +7,9 @@ The Southern California Linux Expo is on January 21-24, 2016, Thursday through S
 Tom has requested that folks with soundboard experience meet with him on Wednesday night so he can go over what is needed for some of the events.  
 
 Here is an overview of what to expect:
- * TUESDAY NIGHT, from 8pm to 10pm -- Unload and start setting up the A/V NOC.
+ * TUESDAY NIGHT, from 8pm to 10pm -- Tom King will be onsite between 2pm and 5pm to check on PSAV.  He will be working with TECH to get Ethernet switches, power strips, and tables setup in the A/V NOC before MPS shows up.  MPS will be onsite sometime after 8pm with a pickup truck of equipment to unload and transport to the A/V NOC.
 
- * WEDNESDAY, 10am until we are done.  (The latest we can stay is 10pm.) -  We need to complete setting up the NOC.  We are renting our equipment for PSAV, who will be handling the installation of the audio equipment.  Once they are done, which should be around 1pm, we will be installing and testing the cameras and video streaming computers.
+ * WEDNESDAY, 10am until we are done.  (The latest we can stay is 10pm.)  -- Tom King will be onsite at 8am.  Lan will be onsite between 8:30 and 9am.  MPS will be onsite after 10am.   We need to complete setting up the NOC.  We are renting our equipment from PSAV, who will be handling the installation of the audio equipment.  Once they are done, which should be around 1pm, we will be installing and testing the cameras and video streaming computers.  As each room is done, Tom is adding onto the recording audio chain and needs help taping down the audio and camera Ethernet.
 
  * THURSDAY - SUNDAY (8am to 6pm*) - We are proposing 5-hour morning and afternoon shifts. Morning shifts will start around 8am, and primarily involve making sure all the rooms are ready for sessions.  Afternoon shifts will start at noon, and things can get busy if we need to reset some of the rooms for evening events.    *We need one volunteer with soundboard experience to support evening events.  
 
@@ -21,13 +21,13 @@ SCALE will be at the Pasadena Convention Center, which is in downtown Pasadena w
 Here is an [overview of the Pasadena Convention Center Facility] (http://pasadenacenter.visitpasadena.com/facility/).
 
 
-We are mainly in the two-story [Conference Center] (http://pasadenacenter.visitpasadena.com/facility/conference-center/) and the [Convention Center], which consists of [Exhibit Hall A/B] (http://pasadenacenter.visitpasadena.com/facility/exhibit-halls-ab/) and the [Ballrooms] 
+We are mainly in the two-story [Conference Center] (http://pasadenacenter.visitpasadena.com/facility/conference-center/) and the Convention Center, which consists of [Exhibit Hall A/B] (http://pasadenacenter.visitpasadena.com/facility/exhibit-halls-ab/) and the [Ballrooms] 
 (http://pasadenacenter.visitpasadena.com/ballroom/).  
 
 Registration is in the Convention Center near the entrance to the Expo floor, which are in Exhibit Hall A/B.
 
 Our operations and registration will primarily be on the 2nd floor of the Conference Center.
-* A/V NOC (Room 205) - Our command center.  We handle audio issues and video streaming.  We also provide the video adapters for our presenters.
+* A/V NOC (Room 205) - Our command center.  We handle audio issues and video streaming.  We also provide the video adapters for our speakers.
 * Tech NOC (room 215) - We pick up radios here.  Tech team is responsible for networking and infrastructure support.
 * Speaker lounge/Press (room 207) - This is where the speakers hang out and practice their talks.  There will be a workstation/printer there.
 * Break room (room 208) - This is where the staff hangs out and probably where lunch will be.
@@ -35,7 +35,7 @@ Our operations and registration will primarily be on the 2nd floor of the Confer
 
 ## Communications
 * Email - announcements and discussions usually occur on the [scale-av mailing list] (https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-av).  Please sign up early, as it requires approval to add your subscription.  
-* Radio - We use two-way radios to communicate at the venue.  If you need a radio, please check it out from the Tech NOC; there will be a sign-out sheet.  Check it in at the end of the day so they can charge it. You are responsible for the radio and will be charged if you don't return it.  The radios have two channels, one for A/V and one for general/Tech.  Please ensure your radio stays on your team's channel.  If you have any comments on how well the radios work, there will be a comment box on the sign-out sheet. 
+* Radio - We use two-way radios to communicate at the venue. I believe they are being provided by PSAV.  If you need a radio, please check it out from the Tech NOC; there will be a sign-out sheet.  Check it in at the end of the day so they can recharge the battery. You are responsible for the radio and will be charged if you don't return it.  The radios have two channels, one for A/V and one for general/Tech.  Please ensure your radio stays on your team's channel.  If you have any comments on how well the radios work, there will be a comment box on the sign-out sheet. 
 * Slack - We are also encouraged to use [Slack] (https://scale-conf.slack.com) to chat.  You can download the app to your smart phone or login via your computer.  Please ask Ilan (@socallinuxexpo.org) or Bala  (@socallinuxexpo.org) for an invitation, so you can access our team channels.
 * Messages - There should be someone in the A/V NOC between 8am and 6pm.  Leave a message at the desk.
 
@@ -76,7 +76,7 @@ The bulk of volunteers are needed from 8am to 6pm.  We are aiming for 5-hour shi
 
 We will need at least one volunteer with soundboard experience to support the evening events. Hopefully, this duty will rotate to a different volunteer each night.
 
-Please fill out the Doodle Poll to list your availability.  It is extremely easy to update your availability should things change.  (Click on your name to edit your doodle poll entry.)  Scheduling will be handled on a day-by-day basis.
+Please fill out the Doodle Poll to list your availability.  It is extremely easy to update your availability should things change.  (Hover over your name, then click the pencil icon.)  Scheduling will be handled on a day-by-day basis.
 http://doodle.com/poll/qpabdit4ugq555f5#table
 
 ## Training
