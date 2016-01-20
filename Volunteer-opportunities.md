@@ -28,6 +28,8 @@ There are many ways to volunteer with the SCALE A/V crew.
     - Check audio setup
        - check audio levels
        - make sure microphones have fresh batteries
+       - mic speakers
+       - monitor rooms
 
     - Teardown on Sunday - prefer to have a lot of people, so it goes more quickly
      - Usually start teardown as soon as final event in the room completes
@@ -36,7 +38,11 @@ There are many ways to volunteer with the SCALE A/V crew.
      - Help other teams disassemble and stage their equipment.
 
  ## Volunteer positions within A/V NOC
-** NOTE ** During the mornings, there is a checkout process to ensure the rooms are ready for the day.  Afternoons can be busy because some rooms may need to be reconfigured.  Additionally, some evening events require A/V preparation and support.
+We want everyone cross-trained on both audio and video basics.  We want everyone to be able to handle basic troubleshooting, so our experts can focus on troubleshooting the tricky cases.  Issues with PSAV equipment will be turned over to PSAV to deal with.  We will need to handle issues relating to our own equipment.
+
+During the mornings, we check out the rooms to make sure they are ready for the day.  Before each talk, we make sure the speakers are mic'ed and are able to display to the projector.
+
+In the afternoons, we may need to reconfigure some of the rooms for evening events or for the next day's configuration.
 
   - reception/triage (1 person) 
     * greet people coming to NOC
@@ -48,16 +54,18 @@ There are many ways to volunteer with the SCALE A/V crew.
     * center cameras on speaker
     * adjust scan converter settings to center and maximize slides
   - stream troubleshooting monitoring (1 person)
-    * check for room issues
+    * check for room issues, provide feedback to tech lead and field tech
   - technical lead (1 person)
     * directs field techs, hardware/software hackers to resolve issues 
-  - field techs troubleshooting room audio issues (2 people)
-    - replace batteries in microphones
+  - field techs (2 people, one for each building)
+    - replace batteries in microphones.  (batteries provided by PSAV)
+    - mic the speakers
+    - monitor the rooms
     - mics not working (check receiver)
     - projector issues
     - room speakers not loud enough, feedback, bad cabling
     - streaming computer issues
-  - soundboard operators (usually evening events)  - managed by Tom King
+  - soundboard operators (usually evening events, 5 total)  - managed by Tom King
     - most of the time, this is just turning on certain mic channels during a talk or adjusting volume for a panel speaker
   - hardware/software hackers (as-needed) 
     - deal with issues relating to video streaming computers
