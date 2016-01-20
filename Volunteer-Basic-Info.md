@@ -83,7 +83,9 @@ http://doodle.com/poll/qpabdit4ugq555f5#table
 Training will be provided onsite.
 There are many veteran volunteers who can answer basic questions.
 The [AV Decision Tree] (AV Decision Tree) may be a useful starting point for troubleshooting.
-If you are on monitoring duty, the [Audio Video monitoring workstation notes] (Audio Video monitoring workstation) will be quite useful.
+If you are on monitoring duty, the [Audio Video monitoring workstation notes] (Audio Video monitoring workstation) will be quite useful, though it may need to be updated for 2016.
+Here are [instructions](http://socallinuxexpo.github.io/scale-av-web/usermaunal/podium_computer/) on how to connect the podium computers.
+
 
 ## Questions
 Lan Dang is the volunteer wrangler for the SCALE A/V Team.  Her goal is to make sure SCALE A/V is well-supported, you all have a good experience and want to come back to help out again next year.  Address all questions, concerns, and complaints to her.
