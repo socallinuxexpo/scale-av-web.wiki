@@ -65,8 +65,8 @@ Some things I have learned
 * Here is an example of how to demux the video by creating a pair of files, which consists of video-only m4v and audio-only m4a.
 
 
-    bin/ffmpeg -i Thursday_BallroomA/ubuntu-redux.mp4 -c:v copy -an ubuntu-redux.m4v
-    bin/ffmpeg -i Thursday_BallroomA/ubuntu-redux.mp4 -c:a copy -vn ubuntu-redux.m4a
+        bin/ffmpeg -i Thursday_BallroomA/ubuntu-redux.mp4 -c:v copy -an ubuntu-redux.m4v
+        bin/ffmpeg -i Thursday_BallroomA/ubuntu-redux.mp4 -c:a copy -vn ubuntu-redux.m4a
 
 
 * Open the m4a file in Audacity, tweak it.  
@@ -74,13 +74,13 @@ Some things I have learned
 * Then figure out how to export it and convert it to mp4-compatible audio.(Tried exporting it as flac, then converted it back to m4a.)
 
 
-    bin/ffmpeg -i ubuntu-redux-edited.flac -movflags +faststart -strict -2  ubuntu-redux-edited.m4a
+        bin/ffmpeg -i ubuntu-redux-edited.flac -movflags +faststart -strict -2  ubuntu-redux-edited.m4a
 
 
 * Mux the original video and updated audio into a new mp4.  *Unfortunately, the end result has a high-pitched whine in the audio*
 
 
-    bin/ffmpeg -i ubuntu-redux.m4v -i ubuntu-redux-edited.m4a -c copy ubuntu-redux-edited.mp4
+        bin/ffmpeg -i ubuntu-redux.m4v -i ubuntu-redux-edited.m4a -c copy ubuntu-redux-edited.mp4
 
 
 ## Future
