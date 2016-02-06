@@ -51,8 +51,10 @@ Some things I have learned
 * Audacity works on uncompressed audio.  Therefore, you will have to use the export feature to save the audio in a format that can be muxed back into the video.  
 
 * Audacity has limited output options and tries to outsource it to lame and ffmpeg.  They will link you to the appropriate libraries to download. For our purposes, we prefer aac format or something compatible with m4a.  Due to the licensing restrictions on some of the audio formats, ffmpeg can not be distributed with that codec support built-in.  You may have to compile your own version of ffmpeg and point Audacity to it.
- [https://trac.ffmpeg.org/wiki/CompilationGuide/MacOSX]
- [https://trac.ffmpeg.org/wiki/Encode/AAC]
+
+ https://trac.ffmpeg.org/wiki/CompilationGuide/MacOSX
+
+ https://trac.ffmpeg.org/wiki/Encode/AAC
 
 * You have to experiment with the settings when trying to fix the sound.  These may reduce the obnoxiousness of the original issue, but introduce a different artifact.  These artifacts may be made worse when you export the audio, as you have to encode it into a potentially lossy format.  When you upload it to YouTube, YouTube will do its own reencoding.
 
@@ -62,18 +64,24 @@ Some things I have learned
 
 * Here is an example of how to demux the video by creating a pair of files, which consists of video-only m4v and audio-only m4a.
 
+
     bin/ffmpeg -i Thursday_BallroomA/ubuntu-redux.mp4 -c:v copy -an ubuntu-redux.m4v
     bin/ffmpeg -i Thursday_BallroomA/ubuntu-redux.mp4 -c:a copy -vn ubuntu-redux.m4a
+
 
 * Open the m4a file in Audacity, tweak it.  
 
 * Then figure out how to export it and convert it to mp4-compatible audio.(Tried exporting it as flac, then converted it back to m4a.)
 
+
     bin/ffmpeg -i ubuntu-redux-edited.flac -movflags +faststart -strict -2  ubuntu-redux-edited.m4a
+
 
 * Mux the original video and updated audio into a new mp4.  *Unfortunately, the end result has a high-pitched whine in the audio*
 
+
     bin/ffmpeg -i ubuntu-redux.m4v -i ubuntu-redux-edited.m4a -c copy ubuntu-redux-edited.mp4
+
 
 ## Future
 We need to look ahead to SCALE 15x to see what we can automate or write tools for, to streamline this process next year.
