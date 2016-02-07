@@ -43,7 +43,7 @@ Example:
     ffmpeg -nostdin -i input/BallroomA_Thursday.mp4 -c copy -ss 21:18 -to 1:08:32 future-ubuntu.mp4
 
 ## Editing Notes Overview
-Using ffmpeg and Audacity, I hoped to demux the audio and video, use Audacity to fix the audio, then mux the original video and the updated 
+Using ffmpeg and Audacity, I hoped to demux the audio and video, use Audacity to fix the audio, then mux the original video and the updated audio to make a new mp4, which I would then upload to Youtube.  (Youtube suggests using annotations to redirect people from the old bad video to the new good video.)
 
 Some things I have learned
 
@@ -55,7 +55,7 @@ Some things I have learned
 
  https://trac.ffmpeg.org/wiki/Encode/AAC
 
-* You have to experiment with the settings when trying to fix the sound.  These may reduce the obnoxiousness of the original issue, but introduce a different artifact.  These artifacts may be made worse when you export the audio, as you have to encode it into a potentially lossy format.  When you upload it to YouTube, YouTube will do its own reencoding.
+* You have to experiment with the settings when trying to fix the sound.  These may reduce the obnoxiousness of the original issue, but introduce a different artifact.  These artifacts may be made worse when you export the audio, as you have to reencode it into a potentially lossy format.  When you upload it to YouTube, YouTube will do its own reencoding.
 
 * In Audacity, you must always stop (not just pause) the audio track if you want to apply effects.  Otherwise, all the options will be grayed out.
 
@@ -81,7 +81,7 @@ Some things I have learned
 
         bin/ffmpeg -i ubuntu-redux.m4v -i ubuntu-redux-edited.m4a -c copy ubuntu-redux-edited.mp4
 
-
+* Repeat Audacity tweaks until happy with audio.  Lather, rinse, repeat.
 
 
 ## Future
