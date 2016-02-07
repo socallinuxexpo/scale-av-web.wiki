@@ -42,7 +42,6 @@ Example:
 
     ffmpeg -nostdin -i input/BallroomA_Thursday.mp4 -c copy -ss 21:18 -to 1:08:32 future-ubuntu.mp4
 
-
 ## Editing Notes Overview
 Using ffmpeg and Audacity, I hoped to demux the audio and video, use Audacity to fix the audio, then mux the original video and the updated 
 
@@ -71,7 +70,8 @@ Some things I have learned
 
 * Open the m4a file in Audacity, tweak it.  
 
-* Then figure out how to export it and convert it to mp4-compatible audio.(Tried exporting it as flac, then converted it back to m4a.)
+* Then figure out how to export it and convert it to mp4-compatible audio.(Tried exporting it as flac, then converted it back to m4a.)  NOTE: [YouTube recommended upload encoding] (https://support.google.com/youtube/answer/1722171?hl=en)
+
 
 
         bin/ffmpeg -i ubuntu-redux-edited.flac -movflags +faststart -strict -2  ubuntu-redux-edited.m4a
@@ -79,9 +79,10 @@ Some things I have learned
 
 * Mux the original video and updated audio into a new mp4.  *Unfortunately, the end result has a high-pitched whine in the audio*
 
-
         bin/ffmpeg -i ubuntu-redux.m4v -i ubuntu-redux-edited.m4a -c copy ubuntu-redux-edited.mp4
 
 
+
+
 ## Future
-We need to look ahead to SCALE 15x to see what we can automate or write tools for, to streamline this process next year.
+We need to look ahead to SCALE 15x to see what we can automate or write tools for, to streamline this process next year.  We also need to figure out the various failures that caused missing video, missing slides, and audio issues, to minimize these failures next year.
