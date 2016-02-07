@@ -10,4 +10,4 @@ During the live streams, the video from the camera is muxed with the video from 
 
 Michael Proctor-Smith is currently developing a workflow to enable segmenting the videos by session on Youtube.
 
-However, nothing is perfect, so there is now a [Video Editing] page to explain additional video editing/post-processing/accountability, as it was done for SCALE 14x.
+However, nothing is perfect, so there is now a [Video Editing](Video Editing) page to explain additional video editing/post-processing/accountability, as it was done for SCALE 14x.
