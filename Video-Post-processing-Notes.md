@@ -9,3 +9,5 @@ We may also have most of the presentation material; we encouraged speakers to co
 During the live streams, the video from the camera is muxed with the video from the slides and streamed live to Youtube.  The live stream is available on Youtube as a day-long video.
 
 Michael Proctor-Smith is currently developing a workflow to enable segmenting the videos by session on Youtube.
+
+However, nothing is perfect, so there is now a [Video Editing] page to explain additional video editing/post-processing/accountability, as it was done for SCALE 14x.
