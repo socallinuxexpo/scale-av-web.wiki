@@ -23,13 +23,12 @@ The state of all the videos are currently tracked in the following Google docume
 * Skim through the video and note big issues with audio or anything strange--basically, anything we can either fix or need to note in YouTube description so people don't waste their time.
 * Look into fixing the audio issues of the videos with really bad audio.
   
-## Technical Details 
+## Restrictions
 
 * YouTube channel manager access - to trim YouTube videos or upload new videos
 * SCALE CMS login credentials - to embed the videos into the talk pages
 
-Otherwise, you can try certain things on your own.
-
+For things that don't require credentials you can just download the video files and play around with them.
 The videos were marked Creative Commons, so you should theoretically be able to download any of the videos.  You may need to find a browser extension to make it easier.
 
 ## Video cutting Notes
@@ -43,6 +42,13 @@ Example:
     ffmpeg -nostdin -i input/BallroomA_Thursday.mp4 -c copy -ss 21:18 -to 1:08:32 future-ubuntu.mp4
 
 ## Editing Notes Overview
+There are probably a lot of options out there.  
+
+This suggestion was left in the comments: [Online audio noise reduction](http://audiodenoise.com/)
+
+
+Lan's method:
+
 Using ffmpeg and Audacity, I hoped to demux the audio and video, use Audacity to fix the audio, then mux the original video and the updated audio to make a new mp4, which I would then upload to Youtube.  (Youtube suggests using annotations to redirect people from the old bad video to the new good video.)
 
 Some things I have learned
