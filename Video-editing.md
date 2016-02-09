@@ -6,6 +6,7 @@ After SCALE, we check the [socallinuxexpo YouTube channel] (http://youtube.com/s
 * Videos should be trimmed to remove dead air and the audio should be of decent quality.
 * Eventually, these videos should be embedded into the SCALE website talk pages
 * Eventually, these videos should be added to a YouTube playlist.
+* We want to unlist and not promote videos that have serious issues with audio, are missing audio, or are incomplete
 
 ## Problem videos
 * On Saturday and Sunday, room video streams were automatically segmented and uploaded into individual events.  We need to manually do this with the Thursday/Friday videos.
@@ -44,7 +45,11 @@ Example:
 ## Editing Notes Overview
 There are probably a lot of options out there.  
 
-This suggestion was left in the comments: [Online audio noise reduction](http://audiodenoise.com/)
+This suggestion was left in the comments: [Online audio noise reduction](http://audiodenoise.com/)  However, I was not able to get it to work when I uploaded one of my sound files.
+
+Here are a couple of interesting guides to Audacity, from the Audacity manual.  One is a general guide to remastering audio.  The other features the notch filter and says it can handle loud hums and high pitched whistles:
+   [http://wiki.audacityteam.org/wiki/Improving_and_Remastering_Audio] (http://wiki.audacityteam.org/wiki/Improving_and_Remastering_Audio)
+   [http://manual.audacityteam.org/o/man/notch_filter.html] (http://manual.audacityteam.org/o/man/notch_filter.html)
 
 
 Lan's method:
